@@ -1,10 +1,10 @@
 export const siteConfig = {
-  name: "Ryan Fitzgerald",
-  title: "Senior Software Engineer",
-  description: "Portfolio website of Ryan Fitzgerald",
+  name: "Olivier Ndacyayisenga",
+  title: "junior Software Engineer",
+  description: "Portfolio website of Olivier Ndacyayisenga",
   accentColor: "#1d4ed8",
   social: {
-    email: "your-email@example.com",
+    email: "nceeolivier27@gmail.com",
     linkedin: "https://linkedin.com/in/yourprofile",
     twitter: "https://x.com/rfitzio",
     github: "https://github.com/RyanFitzgerald",
@@ -37,7 +37,7 @@ export const siteConfig = {
   ],
   experience: [
     {
-      company: "Tech Company",
+      company: "Kigali Tech Company",
       title: "Senior Software Engineer",
       dateRange: "Jan 2022 - Present",
       bullets: [
